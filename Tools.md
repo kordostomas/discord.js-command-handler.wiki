@@ -7,6 +7,8 @@
 
 ## Methods:
 
+**Server** 
+
 ### getId()
 
 ```javascript
@@ -33,3 +35,6 @@ Returns name
    cmdhandler.getServer(id).getUserCount(options)
 ```
 Returns number of users
+
+
+**More Comming soon**
