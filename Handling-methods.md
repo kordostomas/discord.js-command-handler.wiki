@@ -18,7 +18,7 @@ handler.handleCommand(message)
 - Handles commands, runs commands *run* function
 ---
 ```javascript
-handler.handleMention(function)
+handler.onMention(function)
 ```
 - **Function** - function ran on client mention
 
