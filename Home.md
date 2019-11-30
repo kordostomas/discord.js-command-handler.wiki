@@ -4,5 +4,5 @@
 
 Find all methods and properties on this wiki!
 
-[Handling commands methods](https://github.com/TGamingStudio/discord.js-command-handler/wiki/Handling-methods)
-[Tools methods](https://github.com/TGamingStudio/discord.js-command-handler/wiki/Tools)
+- [Handling commands methods](https://github.com/TGamingStudio/discord.js-command-handler/wiki/Handling-methods)
+- [Tools methods](https://github.com/TGamingStudio/discord.js-command-handler/wiki/Tools)
