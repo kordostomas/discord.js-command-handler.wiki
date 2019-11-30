@@ -1,13 +1,13 @@
 # Tools Methods
 
+# Server
+
 ## Variable:
 ```javascript
    cmdhandler.getServer(id)
 ```
 
 ## Methods:
-
-**Server** 
 
 ### getId()
 
@@ -35,6 +35,3 @@ Returns name
    cmdhandler.getServer(id).getUserCount(options)
 ```
 Returns number of users
-
-
-**More Comming soon**
