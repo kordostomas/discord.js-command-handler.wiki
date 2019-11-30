@@ -1,5 +1,7 @@
 # Tools Methods
 
+- [Server](#server)
+
 # Server
 
 ## Variable:
