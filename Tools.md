@@ -37,3 +37,8 @@ Returns name
    cmdhandler.getServer(id).getUserCount(options)
 ```
 Returns number of users
+
+## Properties:
+- `id` - id passed in
+- `handler` - handler executing `getServer()` method
+- `guild` - guild got from id
